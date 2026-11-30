@@ -37,6 +37,7 @@ if (!$login->logged_in()) {
 }
 
 $tpl->name = 'newcache';
+$tpl->menuitem = MNU_CACHES_HIDE;
 
 // load template-specific language variables
 $lang = strtolower($locale);

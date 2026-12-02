@@ -39,7 +39,7 @@
     "league/csv": "^9.6",
     "mervick/material-design-icons": "^2.2",
     "nyholm/psr7": "^1.8",
-    "opencaching/okapi": "dev-master",
+    "opencaching/okapi": "dev-master#3c028213d9f3f9165faa049e99d47fd27f0dfac5",
     "scssphp/scssphp": "^1.0.0",
     "sensio/framework-extra-bundle": "^5.0|^6.0",
     "smarty/smarty": "dev-development",

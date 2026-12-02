@@ -12,17 +12,17 @@ This document says exactly how a new OKAPI version gets to opencaching.de.
    installations). Releases are listed at https://github.com/opencaching/okapi/releases.
 2. **`htdocs/composer.json` pins OKAPI to the release commit**, as
    `"opencaching/okapi": "dev-master#<full commit id>"`. With this pin, a general `composer update`
-   (dependabot, security updates) leaves OKAPI where it is. OKAPI moves only through rule 3.
-3. **Moving OKAPI is a pull request of its own**, against `development`, titled
-   `OKAPI: pin release <short commit id>`. It changes `htdocs/composer.json` and
+   (dependabot, security updates) leaves OKAPI where it is. OKAPI changes only through rule 3.
+3. **To change the installed version of OKAPI, create a pull request with a single commit**,
+   titled `OKAPI: pin release <short commit id>`. It changes `htdocs/composer.json` and
    `htdocs/composer.lock` and nothing else, and links the release notes.
 4. **The OKAPI maintainers review that pull request** before it is merged.
 5. **Nothing else is edited by hand.** OKAPI reads the installed commit from Composer itself; there
    is no version file to keep in step (`htdocs/okapi/meta.php` is gone).
 
-## Moving the pin (rule 3)
+## Changing the installed version (rule 3)
 
-From a branch of `development`, in `htdocs/`:
+From a branch of the target branch (usually `development`), in `htdocs/`:
 
 ```bash
 # 1. pin the release commit (full 40-character id from the release notes)

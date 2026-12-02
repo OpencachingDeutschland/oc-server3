@@ -178,7 +178,7 @@ $tpl->assign('desc', htmlspecialchars($representDesc, ENT_COMPAT, 'UTF-8'));
 
 // Add editor scripts via Smarty header mechanism
 if ($descMode == EditorConstants::EDITOR_MODE) {
-    $tpl->add_header_javascript('resource2/tinymce/tiny_mce_gzip.js');
+    $tpl->add_header_javascript('resource2/tinymce/tiny_mce_dev.js');
     $tpl->add_header_javascript(
         'resource2/tinymce/config/desc.js.php?cacheid=0&lang=' . strtolower($locale)
     );

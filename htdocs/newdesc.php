@@ -226,7 +226,7 @@ if ($error == false) {
                 $headers = tpl_get_var('htmlheaders') . "\n";
                 if ($descMode == EditorConstants::EDITOR_MODE) {
                     // TinyMCE
-                    $headers .= '<script language="javascript" type="text/javascript" src="resource2/tinymce/tiny_mce_gzip.js"></script>' . "\n";
+                    $headers .= '<script language="javascript" type="text/javascript" src="resource2/tinymce/tiny_mce_dev.js"></script>' . "\n";
                     $headers .= '<script language="javascript" type="text/javascript" src="resource2/tinymce/config/desc.js.php?cacheid=' . ((int)$cache_id) . '&lang=' . strtolower($locale) . '"></script>' . "\n";
                 }
                 $headers .= '<script language="javascript" type="text/javascript" src="' . editorJsPath() . '"></script>' . "\n";

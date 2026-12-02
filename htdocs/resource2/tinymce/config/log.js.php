@@ -4,13 +4,7 @@ if (isset($_REQUEST['lang'])) {
     $lang = $_REQUEST['lang'];
 }
 ?>
-tinyMCE_GZ.init({
-    plugins : 'advhr,contextmenu,emotions,insertdatetime,paste,table',
-    themes : 'advanced',
-    languages : '<?php echo $lang; ?>',
-    disk_cache : true,
-    debug : false
-});
+
 tinyMCE.init({
     mode : "textareas",
     theme : "advanced",

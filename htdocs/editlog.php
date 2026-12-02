@@ -393,7 +393,7 @@ if ($descMode == EditorConstants::HTML_MODE) {
     $tpl->assign('descMode', EditorConstants::HTML_MODE);
 } else {
     // TinyMCE
-    $tpl->add_header_javascript('resource2/tinymce/tiny_mce_gzip.js');
+    $tpl->add_header_javascript('resource2/tinymce/tiny_mce_dev.js');
     $tpl->add_header_javascript(
         'resource2/tinymce/config/log.js.php?lang=' . strtolower($opt['template']['locale'])
     );

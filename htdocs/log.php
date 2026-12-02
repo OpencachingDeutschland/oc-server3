@@ -189,7 +189,7 @@ if ($cacheId != 0) {
 
     // add javascript-header if editor
     if ($descMode == EditorConstants::EDITOR_MODE) {
-        $tpl->add_header_javascript('resource2/tinymce/tiny_mce_gzip.js');
+        $tpl->add_header_javascript('resource2/tinymce/tiny_mce_dev.js');
         $tpl->add_header_javascript(
             'resource2/tinymce/config/log.js.php?lang=' . strtolower($opt['template']['locale'])
         );

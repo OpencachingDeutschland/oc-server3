@@ -415,8 +415,6 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         log_channel?: scalar|Param|null, // The channel of log message. Null to let Symfony decide. // Default: null
  *     }>,
  *     web_link?: bool|array{ // Web links configuration
-<<<<<<< HEAD
-<<<<<<< HEAD
  *         enabled?: bool|Param, // Default: true
  *     },
  *     lock?: Param|bool|string|array{ // Lock configuration
@@ -425,19 +423,6 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  *     semaphore?: Param|bool|string|array{ // Semaphore configuration
  *         enabled?: bool|Param, // Default: false
-=======
- *         enabled?: bool|Param, // Default: false
-=======
- *         enabled?: bool|Param, // Default: true
->>>>>>> 2de077fe (update 2026-Nov-24)
- *     },
- *     lock?: Param|bool|string|array{ // Lock configuration
- *         enabled?: bool|Param, // Default: false
- *         resources?: Param|string|array<string, Param|string|list<scalar|Param|null>>,
- *     },
- *     semaphore?: Param|bool|string|array{ // Semaphore configuration
- *         enabled?: bool|Param, // Default: false
->>>>>>> d44f2a85 (update composer+yarn packages)
  *         resources?: Param|string|array<string, scalar|Param|null>,
  *     },
  *     messenger?: bool|array{ // Messenger configuration

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b948d91c7ff761d24705e5855b974178",
+    "content-hash": "7658d243c65b953ee22e2c116a5a9876",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -3071,12 +3071,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/opencaching/okapi.git",
-                "reference": "047e18fa9c4a7cf3aa37b9d60f8df5a9320b5ffe"
+                "reference": "3c028213d9f3f9165faa049e99d47fd27f0dfac5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opencaching/okapi/zipball/047e18fa9c4a7cf3aa37b9d60f8df5a9320b5ffe",
-                "reference": "047e18fa9c4a7cf3aa37b9d60f8df5a9320b5ffe",
+                "url": "https://api.github.com/repos/opencaching/okapi/zipball/3c028213d9f3f9165faa049e99d47fd27f0dfac5",
+                "reference": "3c028213d9f3f9165faa049e99d47fd27f0dfac5",
                 "shasum": ""
             },
             "require": {
@@ -3093,7 +3093,7 @@
                 "source": "https://github.com/opencaching/okapi/tree/master",
                 "issues": "https://github.com/opencaching/okapi/issues"
             },
-            "time": "2026-11-22T09:45:42+00:00"
+            "time": "2026-12-02T10:23:37+00:00"
         },
         {
             "name": "psr/cache",

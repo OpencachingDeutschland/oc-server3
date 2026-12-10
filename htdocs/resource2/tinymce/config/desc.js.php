@@ -1,61 +1,75 @@
 <?php
-$cacheID = 0;
-if (isset($_REQUEST['cacheid'])) {
-    $cacheID = $_REQUEST['cacheid'];
-}
-
-$lang = 'de';
-if (isset($_REQUEST['lang'])) {
-    $lang = $_REQUEST['lang'];
-}
+$cacheID = isset($_REQUEST['cacheid']) ? (int)$_REQUEST['cacheid'] : 0;
+$lang = str_replace('_', '-', strtolower($_REQUEST['lang'] ?? 'de'));
 ?>
-tinyMCE_GZ.init({
-    plugins : 'advhr,contextmenu,emotions,insertdatetime,paste,table',
-    themes : 'advanced',
-    languages : '<?php echo $lang; ?>',
-    disk_cache : true,
-    debug : false
+tinymce.init({
+    selector: 'textarea:not(.mceNoEditor)',
+    license_key: 'gpl',
+    language: '<?= htmlspecialchars($lang) ?>',
+	language_url: 'resource2/tinymce/langs/<?= $lang ?>.js',
+    skin_url: 'resource2/tinymce/skins/ui/oxide',
+
+    // define used plugins
+    plugins: 'emoticons insertdatetime table link image lists charmap autolink',
+
+    // de-/activate menu bar
+    menubar: false,
+
+    // define content of tool bar
+	toolbar: [
+		'undo redo | cut copy removeformat | link unlink image | hr | fontfamily fontsize',
+		'bold italic | alignleft aligncenter alignright alignjustify | bullist numlist | insertdatetime | forecolor backcolor | charmap emoticons',
+		'visualchars'
+	],
+
+    // define available font types and sizes
+    font_family_formats: 'Arial=arial, helvetica, sans-serif; Georgia=georgia, serif;' +
+                         'Verdana=verdana, geneva, sans-serif; Courier=courier, courier-new, monospace;' +
+                         'Times=times, times-new-roman, serif',
+    font_size_formats: '8pt 10pt 12pt 14pt 18pt 24pt 36pt',
+
+    // set default font type and size
+    content_style: 'body { font-family: Arial, sans-serif; font-size: 12pt; }',   
+
+    // define default menu (mouse right click): false (native menu), true (TinyMCE menu)
+    contextmenu: false,
+
+    // define default format for date/time and possible other options
+    insertdatetime_dateformat: '%d.%m.%Y',
+    insertdatetime_timeformat: '%H:%M:%S',
+	insertdatetime_formats: [
+		'%d.%m.%Y',
+		'%Y-%m-%d',
+		'%m/%d/%Y',
+		'%a, %d. %B %Y',
+		'%H:%M:%S'
+	],
+
+    // Link target for links, like 'same window' or 'new window'
+    link_default_target: '_blank',
+
+    // define if text area can be resized: true (only vertical), false (none), 'both' (both directions)
+    resize: 'both',
+
+    setup: function(editor) {
+        editor.on('init', postEditorInit);
+    },
+    content_css: 'resource2/tinymce/config/content.css',
+
+    // integrate image upload option
+    file_picker_types: 'image',
+    file_picker_callback: function(callback, value, meta) {
+        window.open(
+            '../../../../imagebrowser.php?cacheid=<?= $cacheID ?>',
+            '',
+            'width=450,height=550,menubar=no,scrollbars=yes,status=no,location=no,resizable=yes'
+        );
+        // imagebrowser.php muss nach dem Auswählen callback(url) aufrufen
+        // -> siehe unten
+    },
 });
-tinyMCE.init({
-    mode : "textareas",
-    theme : "advanced",
 
-    plugins : "advhr,contextmenu,emotions,insertdatetime,paste,table",
-
-    theme_advanced_buttons1 : "cut,copy,paste,pasteword,pastetext,removeformat,separator,undo,redo,separator,link,unlink,image,separator,fontselect,fontsizeselect",
-    theme_advanced_buttons2 : "bold,italic,separator,justifyleft,justifycenter,justifyright,justifyfull,separator,bullist,numlist,separator,insertdate,inserttime,separator,forecolor,backcolor,charmap,emotions",
-    theme_advanced_buttons3 : "visualaid,tablecontrols,separator,advhr",
-
-    theme_advanced_toolbar_location : "top",
-    theme_advanced_toolbar_align : "left",
-    theme_advanced_path_location : "bottom",
-    plugin_insertdate_dateFormat : "%Y-%m-%d",
-    plugin_insertdate_timeFormat : "%H:%M:%S",
-    file_browser_callback : "imageBrowser",
-
-    theme_advanced_resize_horizontal : false,
-    theme_advanced_resizing : true,
-    editor_deselector : "mceNoEditor",
-    language : "<?php echo $lang; ?>",
-    preformatted : true,
-    remove_linebreaks : false,
-    oninit : "postEditorInit",
-
-    content_css : "resource2/tinymce/config/content.css"
-});
-
-var fileBrowserReturnURL = "";
-var fileBrowserWin;
-var fileBrowserFieldName;
-
-function imageBrowser(field_name, url, type, win)
-{
-  window.open('../../../../imagebrowser.php?cacheid=<?php echo $cacheID+0; ?>', '', 'width=450,height=550,menubar=no,scrollbars=yes,status=no,location=no,resizable=yes,status=no,dependent');
-  fileBrowserWin = win;
-  fileBrowserFieldName = field_name;
-}
-
-function fileBrowserReturn(url)
-{
-  fileBrowserWin.document.forms[0].elements[fileBrowserFieldName].value = url;
-}
+// imagebrowser.php muss diese Funktion aufrufen, um die URL zurückzugeben:
+window.tinymceFilePickerCallback = function(url) {
+    // Wird von imagebrowser.php via window.opener aufgerufen
+};

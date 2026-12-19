@@ -15,12 +15,13 @@ tinymce.init({
     // de-/activate menu bar
     menubar: false,
 
-    // define content of tool bar
+    // define content of tool bars
 	toolbar: [
 		'undo redo | cut copy removeformat | link unlink image | hr | fontfamily fontsize',
-		'bold italic | alignleft aligncenter alignright alignjustify | bullist numlist | insertdatetime | forecolor backcolor | charmap emoticons',
+		'bold italic | alignleft aligncenter alignright alignjustify | bullist numlist | table | insertdatetime | forecolor backcolor | charmap emoticons',
 		'visualchars'
 	],
+	table_toolbar: 'tableprops tablerowprops tablecellprops | tableinsertrowbefore tableinsertrowafter tabledeleterow | tableinsertcolbefore tableinsertcolafter tabledeletecol | tablemergecells tablesplitcells | tabledelete',
 
     // define available font types and sizes
     font_family_formats: 'Arial=arial, helvetica, sans-serif; Georgia=georgia, serif;' +

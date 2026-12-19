@@ -191,7 +191,8 @@ if ($cacheId != 0) {
     if ($descMode == EditorConstants::EDITOR_MODE) {
         $tpl->add_header_javascript('resource2/tinymce/tinymce.min.js');
         $tpl->add_header_javascript(
-             'resource2/tinymce/config/log.js.php?lang=' . strtolower($opt['template']['locale']));
+             'resource2/tinymce/config/log.js.php?lang=' . strtolower($opt['template']['locale'])
+        );
     }
     $tpl->add_header_javascript(editorJsPath());
 

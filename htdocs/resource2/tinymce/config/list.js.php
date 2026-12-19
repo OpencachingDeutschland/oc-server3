@@ -9,7 +9,7 @@ tinymce.init({
     skin_url: 'resource2/tinymce/skins/ui/oxide',
 
     // define used plugins
-    plugins: 'emoticons insertdatetime table link image lists charmap autolink',
+    plugins: 'emoticons insertdatetime link image lists charmap autolink',
 
     // de-/activate menu bar
     menubar: false,

@@ -1,44 +1,62 @@
 <?php
-$lang = 'de';
-if (isset($_REQUEST['lang'])) {
-    $lang = $_REQUEST['lang'];
-}
+$lang = str_replace('_', '-', strtolower($_REQUEST['lang'] ?? 'de'));
 ?>
+tinymce.init({
+    selector: 'textarea:not(.mceNoEditor)',
+    license_key: 'gpl',
+    language: '<?= htmlspecialchars($lang) ?>',
+	language_url: 'resource2/tinymce/langs/<?= $lang ?>.js',
+    skin_url: 'resource2/tinymce/skins/ui/oxide',
 
-tinyMCE_GZ.init({
-    plugins : 'advhr,contextmenu,emotions,insertdatetime,paste,table',
-    themes : 'advanced',
-    languages : '<?php echo $lang; ?>',
-    disk_cache : true,
-    debug : false
-});
-tinyMCE.init({
-    mode : "textareas",
-    theme : "advanced",
+    // define used plugins
+    plugins: 'emoticons insertdatetime table link image lists charmap autolink',
 
-    plugins : "advhr,contextmenu,emotions,insertdatetime,paste,table",
+    // de-/activate menu bar
+    menubar: false,
 
+    // define content of tool bar
+	toolbar: [
+		'undo redo | cut copy removeformat | link unlink | hr | fontfamily fontsize',
+		'bold italic | alignleft aligncenter alignright alignjustify | bullist numlist | insertdatetime | forecolor backcolor | charmap emoticons',
+		'visualchars'
+	],
+
+    // define available font types and sizes
+    font_family_formats: 'Arial=arial, helvetica, sans-serif; Georgia=georgia, serif;' +
+                         'Verdana=verdana, geneva, sans-serif; Courier=courier, courier-new, monospace;' +
+                         'Times=times, times-new-roman, serif',
+    font_size_formats: '8pt 10pt 12pt 14pt 18pt 24pt 36pt',
+
+    // set default font type and size
+    content_style: 'body { font-family: Arial, sans-serif; font-size: 12pt; }',   
+
+    // define default menu (mouse right click): false (native menu), true (TinyMCE menu)
+    contextmenu: false,
+
+    // define default format for date/time and possible other options
+    insertdatetime_dateformat: '%d.%m.%Y',
+    insertdatetime_timeformat: '%H:%M:%S',
+	insertdatetime_formats: [
+		'%d.%m.%Y',
+		'%Y-%m-%d',
+		'%m/%d/%Y',
+		'%a, %d. %B %Y',
+		'%H:%M:%S'
+	],
+
+    // Link target for links, like 'same window' or 'new window'
+    link_default_target: '_blank',
+
+    // define if text area can be resized: true (only vertical), false (none), 'both' (both directions)
+    resize: 'both',
+
+    // define size of text area
     width: 580,
     height: 220,
 
-    theme_advanced_buttons1 : "cut,copy,paste,pasteword,pastetext,removeformat,separator,undo,redo,separator,link,unlink,image,separator,fontselect,fontsizeselect",
-    theme_advanced_buttons2 : "bold,italic,separator,justifyleft,justifycenter,justifyright,justifyfull,separator,bullist,numlist,separator,insertdate,inserttime,separator,forecolor,backcolor,charmap,emotions,separator,visualaid,advhr",
-    theme_advanced_buttons3 : "",
+    setup: function(editor) {
+        editor.on('init', postEditorInit);
+    },
 
-    theme_advanced_toolbar_location : "top",
-    theme_advanced_toolbar_align : "left",
-    theme_advanced_path_location : "bottom",
-    plugin_insertdate_dateFormat : "%Y-%m-%d",
-    plugin_insertdate_timeFormat : "%H:%M:%S",
-    file_browser_callback : "",
-
-    theme_advanced_resize_horizontal : false,
-    theme_advanced_resizing : true,
-    editor_deselector : "mceNoEditor",
-    language : "<?php echo $lang; ?>",
-    preformatted : true,
-    remove_linebreaks : false,
-    oninit : "postEditorInit",
-
-    content_css : "resource2/tinymce/config/content.css"
+    content_css: 'resource2/tinymce/config/content.css',
 });

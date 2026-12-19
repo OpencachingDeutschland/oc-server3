@@ -11,97 +11,77 @@
         verbessert und zur Version 2 weiterentwickelt. Anfang 2011 wurde die Entwicklung vorübergehend eingestellt, bis
         der neue Verein Opencaching Deutschland sie Mitte 2012 unter der Versionsnummer&nbsp;3.0 wieder aufnahm.</p>
 
-    <p>Im Folgenden sind alle Veränderungen ab OC Version&nbsp;3.0 aufgelistet. Manche Kleinigkeiten wurden zur besseren
+    <p>Im Folgenden sind die Veränderungen ab OC Version&nbsp;3.0 aufgelistet. Manche Kleinigkeiten wurden zur besseren
         Übersicht weggelassen; sie sind im <a href="https://opencaching.atlassian.net/jira/core/projects/RED/board">Issue-Tracker</a>,
         in der <a href="https://github.com/OpencachingDeutschland/oc-server3/commits/stable">Codehistorie</a> und im
         <a href="https://forum.opencaching.de/viewforum.php?f=43&sid=5c2bc53c2a4be44e62c44d58330f8c8f">Entwicklerforum</a> nachlesbar. Neue Funktionen
         werden manchmal schon vorab freigegeben.
     </p>
 
-    <p><strong>Neuere Updates werden im
-        <a href="https://blog.opencaching.de/roadmap/" target="_blank">Opencaching-Blog</a> aufgeführt.</strong></p>
+    <h2>Versionen</h2>
 
-
-    <p>Links zu älteren, redaktionell aufbereitete Erläuterung zu OC-Versionen im <em>Opencaching-</em> und im
-        <em>Altmetall</em>-Blog:</p>
-    <ul>
-        <li><a href="https://web.archive.org/web/20160415144056/https://blog.dafb-o.de/oc-3-0v18-marker-bei-koordinatensuche-fotos-sortieren-koordinatenumrechnung/">
-            Version 18</a>: Marker bei Koordinatensuche, Fotos sortieren, Koordinatenumrechnung
-        </li>
-        <li><a href="https://web.archive.org/web/20170704102709/https://blog.opencaching.de/2016/03/oc-3-0v17-wartungszustand-loggen-koordinatenhistorien/">
-            Version 17</a>: Wartungszustand loggen, Koordinatenhistorien
-        </li>
-        <li><a href="http://blog.opencaching.de/2016/02/oc-30v16/">
-            Version 16</a>: Sortierbare Suche, Unicode-Zeichen uvm.
-        </li>
-        <li><a href="http://blog.opencaching.de/2015/09/oc-30v14/">
-            Version 15</a>: Weitergabe privater Cachelisten, Lesezeichen für Cachelisten, Anzeige der Empfehlungen
-        </li>
-        <li><a href="https://web.archive.org/web/20160503034601/https://blog.dafb-o.de/opencaching-3v14/">
-            Version 14</a>: Ausbau der Cachelistenfunktionen, Zähmung des HTML-Purifiers, Sprachsuche ...
-        </li>
-        <li><em data-href="https://blog.dafb-o.de/oc-3-0v13-listen-neue-suchoption-und-mehr/">
-            Version 13</em>: Listen, neue Suchoption und mehr ...
-        </li>
-        <li><a href="https://web.archive.org/web/20160526114758/https://blog.dafb-o.de/opencaching-3-0-version-11-veroeffentlicht/">
-            Version 11</a>: Automatische Verkleinerung von Bildern, Links zu Logeinträgen ...
-        </li>
-        <li><a href="https://web.archive.org/web/20160514223220/https://blog.dafb-o.de/opencaching-de-version-10-freigegeben/">
-            Version 10</a>: Nachladen von Logeinträgen, ausführliche Statistik im Benutzerprofil ...
-        </li>
-        <li><a href="https://web.archive.org/web/20160511022101/https://blog.dafb-o.de/alle-neune-oder-ein-update-fuer-opencachingde/">
-            Version 9</a>: Suchfunktion, OConly-Features, Liste der eigenen Caches + Loghistorie, Schutzgebiete ...
-        </li>
-        <li><a href="https://blog.dafb-o.de/opencaching-3-0-version-8-veroeffentlicht/">
-            Version 8</a>: Statuslogs, Listinglayout, Koordinaten für zusätzliche Wegpunkte, Safari-Caches,
-            Kartenfilteroptionen speichern, automatische Archivierung
-        </li>
-        <li><a href="https://web.archive.org/web/20160514141406/https://blog.dafb-o.de/okapi-jetzt-auch-fuer-opencaching-de/">
-            Version 7</a>: OKAPI
-        </li>
-        <li><a href="https://web.archive.org/web/20160522184843/https://blog.dafb-o.de/oc-3-0-6-loggen-mit-uhrzeit/">
-            Version 6</a>: Loggen mit Uhrzeit, Schutz vor Listingvandalismus
-        </li>
-        <li><a href="https://web.archive.org/web/20160527023328/https://blog.dafb-o.de/opencaching-3-0-5-veroeffentlicht/">
-            Version 5</a>: neue Karte, Vorschaubilder, Bildgalerien, Online-Hilfe ...; vorab: <a
-            href="https://web.archive.org/web/20160514153553/https://blog.dafb-o.de/neue-icons-auf-der-cachekarte/">
-            neue Kartensymbole</a>
-        </li>
-        <li><a href="https://web.archive.org/web/20130805024214/http://blog.dafb-o.de/neues-aus-dem-hause-opencaching-de/">
-            Version 4</a>: GPX-Wegpunkte und -Bildeinbettung, Nano-Caches, neue Datenlizenz
-        </li>
-    </ul>
-    <br/>
-
-    <div class="changelog-changes">
-
-        <p id="additional"><strong>Zusätzliche Änderungen</strong></p>
+    <div class="changelog-changes" id="additional">
+        <p id="v3.1.6"><strong>OC 3.1 Version 6</strong> &ndash; in Vorbereitung</p>
+        <p>Änderungen vor und mit dieser Version:</p>
         <ul>
+            <li>Versionsgeschichte aufgeräumt und anhand von Blog und Git ergänzt.</li>
+            <li>29.11.2026 - Bugfix Uhrzeit beim loggen. Aktualisieren von externen Paketen.</li>
+            <li>17.11.2026 - Spendenbanner und Wero als Spendenmöglichkeit eingeführt. Die Spenndenseite wurde überarbeitet und enthält eine optionale Anzeige des Spendenfortschritts.
+                XSS Sicherheitslücken geflickt.
+                Die Schaltfläche zur Kartenwahl wurde entfernt - es stand auch vorher nur OpenStreetMap zur Auswahl. <a href="https://forum.opencaching.de/viewtopic.php?p=66652#p66652">Forumsbeitrag</a></li>
+        </ul>
+        <br/>
+
+        <p id="v3.1.5"><strong>OC 3.1 Version 5</strong> &ndash; 18. August 2026</p>
+        <p>Änderungen vor und mit dieser Version:</p>
+        <ul>
+            <li>31.03.2026 - Koordinaten können bei der Listingerstellung auch in einem einzigen Feld eingegeben werden.
+                <a href="https://blog.opencaching.de/podcast/oc-talk-151-dornroeschengewinnspiel-neuer-koordinateneditor-und-aschenputtel/">OC Talk 151</a></li>
+            <li>12.02.2026 - Foreneinträgen werden mit Hilfe eines separaten Scripts wieder auf der Startseite angezeigt.</li>
+            <li>Februar 2026 - Auf PHP 8.2 aktualisiert</li>
+            <li>17.01.2024 - Im Stable-Zweig ergänzt: Zeilenumbrüche in importierten Field Notes werden angezeigt.
+                <a href="https://github.com/OpencachingDeutschland/oc-server3/pull/925">Änderung</a></li>
             <li>20.11.2023 - betrifft nur GPX-Export: geänderte Koordinaten werden zu Listingkoordinaten. Originale Ankerkoordinaten werden als separater Wegpunkt in der GPX-Datei vermerkt.</li>
             <li>01.11.2022 - 'Teilgenommen'-Logs zählen nun für die Berechnung der Empfehlungen</li>
             <li>01.06.2022 - Neues Design für Attribute-Icons</li>
             <li>01.05.2022 - Neues Design für Cache-Icons</li>
+            <li>07.01.2020 - Neues <a href="https://blog.opencaching.de/2020/01/entwurf-neu-bei-oc-das-rolli-attribut/">Rollstuhl-Attribut</a>
+                für Caches, die mit Rollstuhl, Rollator oder Kinderwagen erreichbar sind.</li>
             <li>03.12.2018 - Caches im Profil werden nach letztem Fund sortiert</li>
             <li>30.11.2018 - Minikarte bei Safaries durch Globi ersetzt</li>
-            <li>Einführung Symfony</li>
         </ul>
         <br/>
 
-        <p id="v3.1.2"><strong>OC 3.1 Version 2</strong> &ndash; 06. Februar 2017</p>
+        <p id="v3.1.4"><strong>OC 3.1 Version 4</strong> &ndash; Blogbeitrag vom 01. Oktober 2017</p>
+        <ul>
+            <li>Bildergalerie für Fotos zu eigenen Caches, Hinweis auf unveröffentlichte Caches und Umstellung auf HTTPS.
+                <a href="https://blog.opencaching.de/2017/10/oc-version-3-1-4-neue-bildergalerie-hinweis-auf-nicht-veroeffentliche-caches/">Blogbeitrag</a></li>
+        </ul>
+        <br/>
+
+        <p id="v3.1.3"><strong>OC 3.1 Version 3</strong> &ndash; Blogbeitrag vom 15. September 2017</p>
+        <ul>
+            <li>Attribut für sehbehinderte Menschen und größere Bild-Uploads.
+                <a href="https://blog.opencaching.de/2017/09/oc-version-3-1-3-neues-attribut-und-neue-bildgroessen/">Blogbeitrag</a></li>
+        </ul>
+        <br/>
+
+        <p id="v3.1.2"><strong>OC 3.1 Version 2</strong> &ndash; 06. Februar 2017
+            (<a href="https://blog.opencaching.de/2017/02/version-3-1-2-mit-kleinen-schritten-geht-es-voran/">Blogbeitrag</a>)</p>
         <p>neu:</p>
         <ul>
-            <li>Benutzer Suche <a href="http://redmine.opencaching.de/issues/1015" target="_blank">#1015</a></li>
+            <li>Benutzer Suche <a href="https://web.archive.org/web/20191015033706/https://redmine.opencaching.de/issues/1015" target="_blank">#1015</a></li>
         </ul>
         <p>Geändert / verbessert:</p>
         <ul>
             <li>Login Probleme zwischen lib und lib2 Code behoben</li>
             <li>Scrutinizer Patches eingespielt</li>
-            <li>Empfehlungsstern verschwindet <a href="http://redmine.opencaching.de/issues/1013"
+            <li>Empfehlungsstern verschwindet <a href="https://web.archive.org/web/20191015033556/https://redmine.opencaching.de/issues/1013"
                                                  target="_blank">#1013</a></li>
-            <li>Versteckte Caches nach Cachetype im Profil... <a href="http://redmine.opencaching.de/issues/1001"
+            <li>Versteckte Caches nach Cachetype im Profil... <a href="https://web.archive.org/web/20191015035339/https://redmine.opencaching.de/issues/1001"
                                                                  target="_blank">#1001</a></li>
-            <li>Sprach Links <a href="http://redmine.opencaching.de/issues/1022" target="_blank">#1022</a></li>
-            <li>Sprach Umschaltung <a href="http://redmine.opencaching.de/issues/995" target="_blank">#995</a></li>
+            <li>Sprach Links <a href="https://web.archive.org/web/20191015040649/https://redmine.opencaching.de/issues/1022" target="_blank">#1022</a></li>
+            <li>Sprach Umschaltung <a href="https://web.archive.org/web/20191015033958/https://redmine.opencaching.de/issues/995" target="_blank">#995</a></li>
         </ul>
         <br/>
 
@@ -115,7 +95,8 @@
         </ul>
         <br/>
 
-        <p id="v3.1.1"><strong>OC 3.1 Version 1</strong> &ndash; 24. Oktober 2016</p>
+        <p id="v3.1.1"><strong>OC 3.1 Version 1</strong> &ndash; 24. Oktober 2016
+            (<a href="https://blog.opencaching.de/2016/10/oc-version-3-1-x-die-neue-generation/">Blogbeitrag</a>)</p>
         <p>neu:</p>
         <ul>
             <li>Field Notes (<a href="https://github.com/mirsch" target="_blank">mirsch</a>)</li>
@@ -147,7 +128,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.19"><strong>OC 3.0 Version 19</strong> &ndash; 28. Juni 2016</p>
+        <p id="v3.0.19"><strong>OC 3.0 Version 19</strong> &ndash; 28. Juni 2016
+            (<a href="https://blog.opencaching.de/2016/07/oc-3-0v19/">Blogbeitrag</a>)</p>
         <p>Geändert / verbessert:</p>
         <ul>
             <li>Entschlüsselte Hinweise können wieder verschlüsselt weden.</li>
@@ -168,6 +150,7 @@
             </li>
             <li>vollständige formale Überarbeitung des Programmcodes (PSR-2, Composer u.a.)</li>
             <li>Vorbereitungen für eine Neuorganisation des Programmcodes (PSR-4, Symfony, Frontend-Tests)</li>
+            <li>09.06.2016 - Symfony wurde parallel zur bestehenden Anwendung <a href="https://github.com/OpencachingDeutschland/oc-server3/pull/346">eingeführt.</a></li>
         </ul>
         <br/>
 
@@ -186,7 +169,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.18"><strong>OC 3.0 Version 18</strong> &ndash; 31. März 2016</p>
+        <p id="v3.0.18"><strong>OC 3.0 Version 18</strong> &ndash; 31. März 2016
+            (<a href="https://web.archive.org/web/20160415144056/https://blog.dafb-o.de/oc-3-0v18-marker-bei-koordinatensuche-fotos-sortieren-koordinatenumrechnung/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Anzeige von Markern bei der Koordinatensuche auf der Karte</li>
@@ -217,11 +201,15 @@
         </ul>
         <br/>
 
-        <p id="v3.0.17"><strong>OC 3.0 Version 17</strong> &ndash; 7. März 2016</p>
+        <p id="v3.0.17"><strong>OC 3.0 Version 17</strong> &ndash; 7. März 2016
+            (<a href="https://web.archive.org/web/20170704102709/https://blog.opencaching.de/2016/03/oc-3-0v17-wartungszustand-loggen-koordinatenhistorien/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
-            <li><a href="http://wiki.opencaching.de/index.php/Das_Onlinelog#Der_Wartungszustand" target="_blank">Wartungszustände
-                    loggen</a></li>
+            <li><a href="http://wiki.opencaching.de/index.php/Das_Onlinelog#Der_Wartungszustand" target="_blank">Wartungszustände loggen</a>:
+                Bei einem Log können "Cache benötigt Wartung" oder "Beschreibung veraltet" angegeben werden.
+                Entsprechende Symbole erscheinen im Listing; der Owner oder andere
+                Benutzer können die Markierungen durch ein weiteres Log zurücksetzen. Sie sollten nur bei wesentlichen Problemen gesetzt werden.
+            </li>
             <li>Koordinatenänderungen werden zwischen den Logs angezeigt. Der Cachebesitzer kann Altkoordinaten über
                 eine Einstellung im Cachelisting schützen; die letzten drei Stellen erscheinen dann als ***.
             </li>
@@ -245,7 +233,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.16"><strong>OC 3.0 Version 16</strong> &ndash; 1. Februar 2016</p>
+        <p id="v3.0.16"><strong>OC 3.0 Version 16</strong> &ndash; 1. Februar 2016
+            (<a href="http://blog.opencaching.de/2016/02/oc-30v16/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Die Ergebnisse der <a href="search.php">Cachesuche</a> sind per Klick auf die Spaltenüberschriften
@@ -263,7 +252,7 @@
             </li>
             <li>Es können nun auch erweiterte Unicode-Zeichen in Cachebeschreibungen, Logs, Profiltexten und
                 Cachelistenbeschreibungen verwendet werden, zum Beispiel Smileys (&rarr; <a
-                    href="http://forum.opencaching.de/index.php?topic=4342.0">weitere Informationen</a>).
+                    href="https://forum.opencaching.de/viewtopic.php?t=4342">weitere Informationen</a>).
             </li>
             <li>OKAPI: Abfrage der eigenen Liste der ignorierten Caches</li>
         </ul>
@@ -314,7 +303,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.15"><strong>OC 3.0 Version 15</strong> &ndash; 19. September 2015</p>
+        <p id="v3.0.15"><strong>OC 3.0 Version 15</strong> &ndash; 19. September 2015
+            (<a href="https://blog.opencaching.de/2015/09/bienvenue/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>französische Übersetzung fertiggstellt; Relaunch von <a
@@ -325,22 +315,20 @@
 
         <p>Geändert / verbessert:</p>
         <ul>
-            <li>bessere Präsentation der Seiten <a href="http://www.opencaching.it"
-                                                   target="_blank">www.opencaching.it</a> und <a
-                    href="http://www.opencachingspain.es" target="_blank">www.opencachingspain.es</a> (<a
-                    href="http://redmine.opencaching.de/issues/816">#816</a>, <a
-                    href="http://redmine.opencaching.de/issues/818">#818</a>)
+            <li>bessere Präsentation der Seiten www.opencaching.it und www.opencachingspain.es (<a
+                    href="https://web.archive.org/web/20191112204300/https://redmine.opencaching.de/issues/816">#816</a>)
             </li>
-            <li>Verbesserungen im Übersetzungssystem</li>
+            <li>Verbesserungen im Übersetzungssystem (<a
+                    href="https://web.archive.org/web/20191015034848/https://redmine.opencaching.de/issues/818">#818</a>)</li>
         </ul>
 
         <p>Korrigiert (Bugfixes):</p>
         <ul>
             <li>sinnvolle Textkonvertierung beim Umschalten zwischen Text- und HTML-Editor (<a
-                    href="http://redmine.opencaching.de/issues/236">#236</a>)
+                    href="https://web.archive.org/web/20191015034009/https://redmine.opencaching.de/issues/236">#236</a>)
             </li>
             <li>GPX- und TXT-Download liefert Cachebeschreibungen möglichst in der gewählten Sprache (<a
-                    href="http://redmine.opencaching.de/issues/852">#852</a>)
+                    href="https://web.archive.org/web/20191112210129/https://redmine.opencaching.de/issues/852">#852</a>)
             </li>
             <li>HTML-Code in Logbenachrichtigungen beseitigt</li>
             <li>&bdquo;An GPS-Gerät senden&ldquo; auf www.opencaching.it, www.opencachingspain.es und www.opencaching.fr
@@ -349,7 +337,9 @@
         </ul>
         <br/>
 
-        <p id="v3.0.14"><strong>OC 3.0 Version 14</strong> &ndash; 5. September 2015</p>
+        <p id="v3.0.14"><strong>OC 3.0 Version 14</strong> &ndash; 5. September 2015
+            (<a href="https://web.archive.org/web/20160503034601/https://blog.dafb-o.de/opencaching-3v14/">Altmetall-Blog</a>,
+            <a href="https://blog.opencaching.de/2015/09/oc-30v14/">OC-Blog</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Weitergabe privater Cachelisten mit Kennwort</li>
@@ -359,16 +349,16 @@
             </li>
             <li>Französische Übersetzung vorbereitet</li>
             <li>Automatisches Drehen von Hochkant-Bilder beim Hochladen
-                (<a href="http://redmine.opencaching.de/issues/732">#732</a>)
+                (<a href="https://web.archive.org/web/20191015044910/https://redmine.opencaching.de/issues/732">#732</a>)
             </li>
             <li>
                 Suchselektion nach Sprache in der Cachebeschreibung ermöglicht gezielte Suche
                 nach Listings in einer bestimmten Sprache
-                (<a href="http://redmine.opencaching.de/issues/48">#48</a>)
+                (<a href="https://web.archive.org/web/20191015034843/https://redmine.opencaching.de/issues/48">#48</a>)
             </li>
             <li>
                 Anzeige der neuen Logs für das gewählte Land
-                (<a href="http://redmine.opencaching.de/issues/183">#183</a>)
+                (<a href="https://web.archive.org/web/20191112211012/https://redmine.opencaching.de/issues/183">#183</a>)
             </li>
             <li>Koordinatenänderungen in der Admin-Cache-Historie (intern)</li>
         </ul>
@@ -377,42 +367,42 @@
         <ul>
             <li>Links auf Wiki und Geokrety.org rufen jetzt lokalisiertes Ziel auf</li>
             <li>Versand von Benachrichtigungs-Emails in der Sprache des Benutzers
-                (<a href="http://redmine.opencaching.de/issues/813">#813</a>)
+                (<a href="https://web.archive.org/web/20191015041428/https://redmine.opencaching.de/issues/813">#813</a>)
             </li>
             <li>Automatisches Nachladen von Logeinträgen für nicht eingeloggte Benutzer
-                (<a href="http://redmine.opencaching.de/issues/785">#785</a>)
+                (<a href="https://web.archive.org/web/20191015034349/https://redmine.opencaching.de/issues/785">#785</a>)
             </li>
             <li>Smilies im HTML-Editormodus einfügen</li>
             <li>Irrtümliches Anlegen dänischer Cachebeschreibungen vermeiden</li>
             <li>Neben deutschen Umlauten sind nun weitere europäische Buchstaben
                 in Benutzernamen erlaubt.
-                (<a href="http://redmine.opencaching.de/issues/212">#212</a>)
+                (<a href="https://web.archive.org/web/20191112205247/https://redmine.opencaching.de/issues/212">#212</a>)
             </li>
             <li>JavaScript-Verbesserung: Icons in der Karten-Popups erscheinen jetzt auch
-                in defekten Browsern. (<a href="http://redmine.opencaching.de/issues/11">#11</a>)
+                in defekten Browsern. (<a href="https://web.archive.org/web/20201130110408/https://redmine.opencaching.de/issues/11">#11</a>)
             </li>
             <li>
                 Englische Übersetzung vervollständigt (
-                <a href="http://redmine.opencaching.de/issues/163">#163</a>,
-                <a href="http://redmine.opencaching.de/issues/184">#184</a>,
-                <a href="http://redmine.opencaching.de/issues/817">#817</a>)
+                <a href="https://web.archive.org/web/20191206212208/https://redmine.opencaching.de/issues/163">#163</a>,
+                <a href="https://web.archive.org/web/20201130103401/https://redmine.opencaching.de/issues/184">#184</a>,
+                <a href="https://web.archive.org/web/20191015043410/https://redmine.opencaching.de/issues/817">#817</a>)
             </li>
         </ul>
 
         <p>Korrigiert (Bugfixes):</p>
         <ul>
             <li>Falschschreibung von Ortsnamen korrigiert
-                (<a href="http://redmine.opencaching.de/issues/175">#175</a>)
+                (<a href="https://web.archive.org/web/20191112204238/https://redmine.opencaching.de/issues/175">#175</a>)
             </li>
             <li>Flaggen in den Cachebeschreibungen durch Bezeichnungen der Sprache
                 ersetzt
             </li>
             <li>Korrektur des in seltenen Fällen falsch angezeigten Datums einer
                 Empfehlung
-                (<a href="http://redmine.opencaching.de/issues/713">#713</a>) [Bug von Version 9]
+                (<a href="https://web.archive.org/web/20191112215041/https://redmine.opencaching.de/issues/713">#713</a>) [Bug von Version 9]
             </li>
             <li>HTML-Filterfunktionen für Logs und Cachebeschreibungen verbessert
-                (<a href="http://redmine.opencaching.de/issues/79">#79</a>),
+                (<a href="https://web.archive.org/web/20191112203629/https://redmine.opencaching.de/issues/79">#79</a>),
                 eine Liste der jetzt verwendbaren HTML-Elemente ist
                 <a href="https://www.opencaching.de/articles.php?page=htmltags">hier</a>
                 zu finden.
@@ -420,20 +410,20 @@
             <li>
                 Popup-Fenster des HTML-Editors werden bei großer Browser-Schrift nicht
                 mehr abgeschnitten.
-                (<a href="http://redmine.opencaching.de/issues/300">#300</a>)
+                (<a href="https://web.archive.org/web/20191112213431/https://redmine.opencaching.de/issues/300">#300</a>)
             </li>
             <li>
                 Nach dem Entfernen eines Eintrags aus der Liste ignorierter Caches landet man wieder
                 auf der richtigen Seite
-                (<a href="http://forum.opencaching.de/index.php?topic=4214">siehe Forum</a>).
+                (<a href="https://forum.opencaching.de/viewtopic.php?t=4214">siehe Forum</a>).
             </li>
             <li>
                 Fehler bei Hint-Eingabe in englischer und spanischer Sprache behoben
-                (<a href="http://redmine.opencaching.de/issues/746">#746</a>, Ticket)
+                (<a href="https://web.archive.org/web/20191112210956/https://redmine.opencaching.de/issues/746">#746</a>, Ticket)
             </li>
             <li>
                 OKAPI aktualisiert jetzt Login-Datum
-                (<a href="http://forum.opencaching.de/index.php?topic=4260.0">siehe Forum</a>)
+                (<a href="https://forum.opencaching.de/viewtopic.php?t=4260">siehe Forum</a>)
             </li>
             <li>
                 OKAPI-Absturz bei '|' im Benutzernamen behoben
@@ -441,19 +431,20 @@
             </li>
             <li>
                 Direktanzeige von Suchergebnissen in Google Maps entfällt
-                (<a href="http://redmine.opencaching.de/issues/31">#31</a>)
+                (<a href="https://web.archive.org/web/20191112204023/https://redmine.opencaching.de/issues/31">#31</a>)
             </li>
             <li>
                 Benachtichtiungsfunktion für neu gesetzte OConly-Attribute korrigiert
-                (<a href="http://redmine.opencaching.de/issues/810">#810</a>) [Bug von Version 9]
+                (<a href="https://web.archive.org/web/20191112220721/https://redmine.opencaching.de/issues/810">#810</a>) [Bug von Version 9]
             </li>
             <li>Außerdem wurde viele weitere, kleinere Fehler behoben - vollständige Liste
-                <a href="http://redmine.opencaching.de/versions/10">hier</a>.
+                <a href="https://web.archive.org/web/20191206212727/https://redmine.opencaching.de/versions/10">hier</a>.
             </li>
         </ul>
         <br/>
 
-        <p id="v3.0.13"><strong>OC 3.0 Version 13</strong> &ndash; 4. Juli 2015</p>
+        <p id="v3.0.13"><strong>OC 3.0 Version 13</strong> &ndash; 4. Juli 2015
+            (<a href="https://blog.opencaching.de/2015/07/oc30v13/" data-href="https://blog.dafb-o.de/oc-3-0v13-listen-neue-suchoption-und-mehr/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li><a href="cachelists.php">Cachelisten</a></li>
@@ -484,7 +475,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.12"><strong>OC 3.0 Version 12</strong> &ndash; 31. Mai 2015</p>
+        <p id="v3.0.12"><strong>OC 3.0 Version 12</strong> &ndash; 31. Mai 2015
+            (<a href="https://blog.opencaching.de/2015/05/oc-3-0v12-patchday-eventlists-safari-icon-bugs-fixex-107-commits/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Link „mehr...“ in der Eventliste auf der Startseite, falls mehr als zehn Events oder Events in anderen
@@ -526,7 +518,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.11"><strong>OC 3.0 Version 11</strong> &ndash; 21. Juni 2014</p>
+        <p id="v3.0.11"><strong>OC 3.0 Version 11</strong> &ndash; 21. Juni 2014
+            (<a href="https://web.archive.org/web/20160526114758/https://blog.dafb-o.de/opencaching-3-0-version-11-veroeffentlicht/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>direkter Link auf ein bestimmtes Log per Rechtsklick auf das zugeh&ouml;rige Symbol und „Link
@@ -556,7 +549,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.10"><strong>OC 3.0 Version 10</strong> &ndash; 24. August 2013</p>
+        <p id="v3.0.10"><strong>OC 3.0 Version 10</strong> &ndash; 24. August 2013
+            (<a href="https://web.archive.org/web/20160514223220/https://blog.dafb-o.de/opencaching-de-version-10-freigegeben/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Wenn mehr als 5 Logeinträge vorhanden sind und man zum Ende des Listings blättert, werden die übrigen
@@ -592,7 +586,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.9"><strong>OC 3.0 Version 9</strong> &ndash; 25. Juli 2013</p>
+        <p id="v3.0.9"><strong>OC 3.0 Version 9</strong> &ndash; 25. Juli 2013
+            (<a href="https://web.archive.org/web/20160511022101/https://blog.dafb-o.de/alle-neune-oder-ein-update-fuer-opencachingde/">Blogbeitrag</a>)</p>
         <p><a href="search.php">Suchfunktion</a> überarbeitet:</p>
         <ul>
             <li>neues, übersichtlicheres Design</li>
@@ -664,7 +659,7 @@
             <li>Inkonsistenzen in Geokret-Daten behoben (Problem mit als verloren gemeldeten Geokrets besteht noch)</li>
             <li>Seitenlayout bei Anzeige von Bildern in der Liste der neuen Logs korrigiert [Bug von Version 5]</li>
             <li>Noch ein Problem bei der Darstellung von Bildern mit ' im Titel behoben [Bug von Version 5]</li>
-            <li>Übernahme von OC-Benutzernamen in den <a href="webchat.php">Chat</a> korrigiert</li>
+            <li>Übernahme von OC-Benutzernamen in den Chat korrigiert</li>
             <li>Versionsinkonsistenz in GPX-Dateien behoben durch vollständige Umstellung auf Groundspeak-Version
                 1.0.1
             </li>
@@ -674,7 +669,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.8"><strong>OC 3.0 Version 8</strong> &ndash; 1. Juni 2013</p>
+        <p id="v3.0.8"><strong>OC 3.0 Version 8</strong> &ndash; 1. Juni 2013
+            (<a href="https://web.archive.org/web/20160529114614/https://blog.dafb-o.de/opencaching-3-0-version-8-veroeffentlicht/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Der Cachestatus kann (nur noch) per Log geändert werden. Dazu gibt es die neuen Logtypen <em>momentan
@@ -726,7 +722,7 @@
             </li>
             <li>Unveröffentlichte und gesperrt/versteckte Caches zählen nicht mehr in der Versteckstatistik mit.</li>
             <li>Log-, Beobachten- und Melde-Buttons sind auch für nicht angemeldete User sichtbar.</li>
-            <li><a href="webchat.php">Chat</a> direkt in die Opencaching.de-Seite integriert</li>
+            <li>Chat direkt in die Opencaching.de-Seite integriert</li>
             <li>maximale Größe für hochgeladene Bilder von 150 auf 250 KB erhöht</li>
             <li>(Nicht-)Ignorieren von Caches wirkt sich sofort auf die Kartendarstellung aus, statt wie bisher
                 zeitverzögert.
@@ -768,7 +764,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.7"><strong>OC 3.0 Version 7</strong> &ndash; 19. April 2013</p>
+        <p id="v3.0.7"><strong>OC 3.0 Version 7</strong> &ndash; 19. April 2013
+            (<a href="https://web.archive.org/web/20160514141406/https://blog.dafb-o.de/okapi-jetzt-auch-fuer-opencaching-de/">Blogbeitrag</a>)</p>
         <ul>
             <li>Neu: <a href="okapi">OKAPI</a></li>
             <li>&bdquo;Apple-Touch-Icons&ldquo; für Smartphones</li>
@@ -776,7 +773,8 @@
         </ul>
         <br/>
 
-        <p id="v3.0.6"><strong>OC 3.0 Version 6</strong> &ndash; 12. April 2013</p>
+        <p id="v3.0.6"><strong>OC 3.0 Version 6</strong> &ndash; 12. April 2013
+            (<a href="https://web.archive.org/web/20160522184843/https://blog.dafb-o.de/oc-3-0-6-loggen-mit-uhrzeit/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>Loggen mit Uhrzeit</li>
@@ -831,7 +829,9 @@
         </ul>
         <br/>
 
-        <p id="v3.0.5"><strong>OC 3.0 Version 5</strong> &ndash; 16. März 2013</p>
+        <p id="v3.0.5"><strong>OC 3.0 Version 5</strong> &ndash; 16. März 2013
+            (<a href="https://web.archive.org/web/20160527023328/https://blog.dafb-o.de/opencaching-3-0-5-veroeffentlicht/">Blogbeitrag</a>,
+            <a href="https://web.archive.org/web/20160514153553/https://blog.dafb-o.de/neue-icons-auf-der-cachekarte/">neue Kartensymbole vorab</a>)</p>
         <p>Karte komplett überarbeitet:</p>
         <ul>
             <li>Markierung von eigenen, gefundenen, nicht gefundenen und <a
@@ -862,8 +862,7 @@
             <li>besser lesbare Koordinatenanzeige</li>
             <li>Bedienung der Suchfunktion verbessert</li>
             <li>schnellerer Abruf der Cachedaten</li>
-            <li>zusätzliches Katenmaterial von <a href="http://www.thunderforest.com/opencyclemap/" target="_blank">OpenCycleMap</a>
-                und <a href="http://www.mapquest.de/" target="_blank">MapQuest</a></li>
+            <li>zusätzliches Katenmaterial von <a href="http://www.thunderforest.com/opencyclemap/" target="_blank">OpenCycleMap</a> und MapQuest</li>
             <li>interne Umstellung von Google Maps Version 2 auf Version 3; <span class="redtext">im Microsoft Internet Explorer recht träge, Verwendung eines anderen Browsers wird empfohlen</span>
             </li>
         </ul>
@@ -889,6 +888,7 @@
             </li>
             <li>verbesserte Bildeinbettung in GPX-Dateien, nun alles wie im Originallisting</li>
             <li>viele Detailverbesserungen bei Formuarlayouts</li>
+            <li>Liste der Administratoren und ihrer Rechte (intern)</li>
             <li>alte HTML-Vorschaufunktion entsorgt</li>
         </ul>
 
@@ -900,11 +900,12 @@
             <li>dänische Flagge bei dänischen Cachebeschreibungen</li>
         </ul>
 
-        <p id="v3.0.4"><strong>OC 3.0 Version 4</strong> &ndash; 17. Februar 2013</p>
+        <p id="v3.0.4"><strong>OC 3.0 Version 4</strong> &ndash; 17. Februar 2013
+            (<a href="https://web.archive.org/web/20130805024214/http://blog.dafb-o.de/neues-aus-dem-hause-opencaching-de/">Blogbeitrag</a>)</p>
         <p>Neu:</p>
         <ul>
             <li>neue Cachegröße &bdquo;nano&ldquo;</li>
-            <li><a href="http://wiki.opencaching.de/index.php/Wegpunkte#Interne.2C_zus.C3.A4tzliche_Wegpunkte"
+            <li><a href="http://wiki.opencaching.de/index.php/Wegpunkte#Interne,_zus%C3%A4tzliche_Wegpunkte_(KO)"
                    target="_blank">Zusätzliche Wegpunkte</a> sind in <a
                     href="http://wiki.opencaching.de/index.php/Wie_erhalte_ich_eine_GPX-Datei%3F" target="_blank">GPX-Dateien</a>
                 enthalten und werden ans GPS-Gerät gesendet
@@ -977,7 +978,7 @@
         <ul>
             <li><a href="./articles.php?page=cacheinfo">Cachebeschreibungs-Info</a> überarbeitet</li>
             <li><a href="./doc/xml/">XML-Interface-Doku</a> und <a
-                    href="https://github.com/OpencachingDeutschland/oc-server3/blob/master/doc/license.txt">Quellcodelizenz</a>
+                    href="https://github.com/OpencachingDeutschland/oc-server3/commit/d1f3e8b7a49701ecbc77aad44a955eb6fabea906#diff-94819ff6da332e1b8604d8c1b07995e5a71d534879f71017a4f837348df44d11">Quellcodelizenz</a>
                 aktualisiert
             </li>
             <li><a href="./articles.php?page=team">Teamliste</a> aktualisiert</li>

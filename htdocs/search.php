@@ -1542,8 +1542,7 @@ if ($options['showresult'] == 1) {
         $download_title = '';
         if (isset($query_name)) {
             $download_title = trim($query_name);
-        }
-        if ($download_title === '' && !empty($options['cachelist']['name'])) {
+        } elseif (!empty($options['cachelist']['name'])) {
             $download_title = trim($options['cachelist']['name']);
         }
 

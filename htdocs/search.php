@@ -1536,7 +1536,19 @@ if ($options['showresult'] == 1) {
         sql_slave("CREATE TEMPORARY TABLE &searchtmp SELECT " . $sql . $sqlLimit);
 
         $count = sql_value_slave("SELECT COUNT(*) FROM &searchtmp", 0);
-        if ($count == 1) {
+
+        // A saved query or a cache list names the download: in the file name and,
+        // for GPX, in the file's <name> element. Other downloads keep the old names.
+        $download_title = '';
+        if (isset($query_name)) {
+            $download_title = trim($query_name);
+        } elseif (!empty($options['cachelist']['name'])) {
+            $download_title = trim($options['cachelist']['name']);
+        }
+
+        if ($download_title !== '') {
+            $sFilebasename = download_filebasename($download_title);
+        } elseif ($count == 1) {
             $sFilebasename = sql_value_slave(
                 "SELECT `caches`.`wp_oc`
                  FROM &searchtmp, `caches`
@@ -1557,10 +1569,10 @@ if ($options['showresult'] == 1) {
         if (!$db['debug']) {
             if ($bUseZip) {
                 header('Content-type: ' . $content_type_zipped);
-                header('Content-disposition: attachment; filename="' . $sFilebasename . '.zip"');
+                header('Content-disposition: ' . download_content_disposition($sFilebasename . '.zip'));
             } else {
                 header('Content-type: ' . $content_type_plain);
-                header('Content-disposition: attachment; filename="' . $sFilebasename . '.' . $output_module . '"');
+                header('Content-disposition: ' . download_content_disposition($sFilebasename . '.' . $output_module));
             }
         }
 
@@ -2580,4 +2592,36 @@ function addToList($list_caches): int
         }
     }
     return $added_waypoints;
+}
+
+/**
+ * File base name for a download named by the user (saved query, cache list):
+ * the name without characters that file systems refuse.
+ *
+ * @param string $title
+ * @return string
+ */
+function download_filebasename($title)
+{
+    $name = preg_replace('/[\\\\\/:*?"<>|\x00-\x1F\x7F]+/u', '_', $title);
+    $name = trim(mb_substr($name, 0, 100), " .");
+
+    return $name === '' ? '_' : $name;
+}
+
+/**
+ * Content-Disposition value for a download file name that may hold non-ASCII
+ * characters (RFC 6266): an ASCII fallback plus the UTF-8 name.
+ *
+ * @param string $filename
+ * @return string
+ */
+function download_content_disposition($filename)
+{
+    $ascii = preg_replace('/[^\x20-\x7E]|["\\\\]/u', '_', $filename);
+    if ($ascii === $filename) {
+        return 'attachment; filename="' . $filename . '"';
+    }
+
+    return 'attachment; filename="' . $ascii . '"; filename*=UTF-8\'\'' . rawurlencode($filename);
 }

@@ -252,7 +252,7 @@ class FieldNoteRepository
             'user_id' => $entity->userId,
             'geocache_id' => $entity->geocacheId,
             'type' => $entity->type,
-            'date' => $entity->date->format(DateTime::ATOM),
+            'date' => $entity->date->format('Y-m-d H:i:s'), // the column is DATETIME: local time, no offset (strict SQL mode refuses ATOM)
             'text' => $entity->text,
         ];
     }

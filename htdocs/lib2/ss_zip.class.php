@@ -142,7 +142,8 @@ class ss_zip
 
         $fnl = strlen($filename);
         $fh = "\x14\x00";    // ver needed to extract
-        $fh .= "\x00\x00";    // gen purpose bit flag
+        // gen purpose bit flag; bit 11: the file name is UTF-8
+        $fh .= preg_match('/[^\x00-\x7F]/', $filename) ? "\x00\x08" : "\x00\x00";
         $fh .= "\x08\x00";    // compression method
         $fh .= "\x00\x00\x00\x00"; // last mod time and date
         $fh .=
@@ -168,7 +169,7 @@ class ss_zip
         $cdir .=
             pack(
                 'va*v3V2',
-                0,
+                0x0B00,   // version made by: NTFS; with 0 (FAT) unzip garbles UTF-8 file names
                 $fh,
                 0,        // file comment length
                 0,        // disk number start

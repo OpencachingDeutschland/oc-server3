@@ -21,6 +21,7 @@ function search_output(): void
 {
     global $opt, $login, $translate;
     global $cache_note_text;
+    global $download_title;
 
     $server_domain = $opt['page']['domain'];
     $server_address = $opt['page']['default_absolute_url'];
@@ -29,8 +30,7 @@ function search_output(): void
     $gpxHead =
         '<?xml version="1.0" encoding="utf-8"?>
 <gpx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1.0" creator="' . $server_name . ' - ' . $server_address . '" xsi:schemaLocation="http://www.topografix.com/GPX/1/0 http://www.topografix.com/GPX/1/0/gpx.xsd http://www.groundspeak.com/cache/1/0/1 http://www.groundspeak.com/cache/1/0/1/cache.xsd https://github.com/opencaching/gpx-extension-v1 https://raw.githubusercontent.com/opencaching/gpx-extension-v1/master/schema.xsd http://www.gsak.net/xmlv1/4 http://www.gsak.net/xmlv1/4/gsak.xsd" xmlns="http://www.topografix.com/GPX/1/0">
-  <name>Cache listing generated from ' . $server_name . '</name>
-  <desc>This is a waypoint file generated from ' . $server_name . '{wpchildren}</desc>
+{name}  <desc>This is a waypoint file generated from ' . $server_name . '{wpchildren}</desc>
   <author>Opencaching.de</author>
   <email>' . text_xmlentities($opt['mail']['contact']) . '</email>
   <url>' . $server_domain . '</url>
@@ -213,6 +213,12 @@ function search_output(): void
 
     $gpxHead = mb_ereg_replace('{wpchildren}', $children, $gpxHead);
     $gpxHead = mb_ereg_replace('{time}', date($gpxTimeFormat, time()), $gpxHead);
+    // <name> only for a download the user named (saved query, cache list)
+    $gpxHead = str_replace(
+        '{name}',
+        isset($download_title) && $download_title !== '' ? '  <name>' . text_xmlentities($download_title) . "</name>\n" : '',
+        $gpxHead
+    );
     append_output($gpxHead);
 
     $user_id = $login->userid;

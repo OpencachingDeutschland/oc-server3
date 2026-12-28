@@ -169,7 +169,7 @@ class ss_zip
         $cdir .=
             pack(
                 'va*v3V2',
-                0,
+                0x0B00,   // version made by: NTFS; with 0 (FAT) unzip garbles UTF-8 file names
                 $fh,
                 0,        // file comment length
                 0,        // disk number start

@@ -31,7 +31,7 @@ class OkapiCronjobsCommand extends Command
 
     protected function execute(InputInterface $input, OutputInterface $output): ?int
     {
-        require_once __DIR__ . '/../../../okapi/autoload.php';
+        require_once __DIR__ . '/../../../vendor/opencaching/okapi/okapi/autoload.php';
         Okapi::execute_prerequest_cronjobs();
         Okapi::execute_cron5_cronjobs();
 

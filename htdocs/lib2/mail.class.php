@@ -123,8 +123,7 @@ class mail extends Smarty
             set_php_locale();
         }
 
-        // check if the target domain exists if the domain does not
-        // exist, the mail is sent to the own domain (?!)
+        // Check if the target domain exists
         $domain = self::getToMailDomain($this->to);
         if (self::is_existent_maildomain($domain) == false) {
             return false;
@@ -167,7 +166,7 @@ class mail extends Smarty
         // check if A exists
         $a = dns_get_record($domain, DNS_A);
 
-        return count($a) > 0;
+        return is_array($a) && count($a) > 0;
     }
 
     /**

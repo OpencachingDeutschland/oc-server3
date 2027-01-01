@@ -39,8 +39,7 @@ cd "${CODE_ROOT}"
 php bin/dbupdate.php
 
 printf '\n***\n*** Install OKAPI \n***\n'
-curl -f "https://test.opencaching.de/okapi/update?install=true" \
-  || printf '\n*** WARNING: OKAPI install request failed (exit %s), continuing\n' "$?" >&2
+php bin/okapi-update.php --install
 
 printf '\n***\n*** updating database structures ... \n***\n'
 php bin/dbsv-update.php

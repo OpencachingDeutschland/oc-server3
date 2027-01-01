@@ -17,6 +17,12 @@ okapi_update();
 
 function okapi_update(): void
 {
+   global $argv;
+
+    if (in_array('--install', $argv ?? [], true)) {
+        $_GET['install'] = 'true';
+    }
+
     require_once __DIR__ . '/../htdocs/vendor/autoload.php';
 
     okapi\Facade::database_update();
